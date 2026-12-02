@@ -22,9 +22,9 @@
      manda: floor((agora - t0) / 12s) mod 3. Atraso não acumula. Painel escondido fica com visibility:hidden
      (não pinta) e recebe postMessage 'hidden' pra parar animação, som, vídeo e download da planilha. -->
 <div id="tv-selo">TV v4 · 12s</div>
-<iframe id="p0" src="mes/index.html?tv=1" title="Iniciais do mês"></iframe>
-<iframe id="p1" src="https://silvapimentadireitomedico-cpu.github.io/dashboard-encerramentos-silva-pimenta/?tv=1" title="Encerramentos do mês"></iframe>
-<iframe id="p2" src="trimestre.html?tv=1" title="Iniciais meta (trimestre)"></iframe>
+<iframe id="p0" src="v2/mes.html?tv=1" title="Iniciais do mês"></iframe>
+<iframe id="p1" src="v2/encerramentos.html?tv=1" title="Encerramentos do mês"></iframe>
+<iframe id="p2" src="v2/trimestre.html?tv=1" title="Iniciais do trimestre"></iframe>
 <script>
 const ORDEM = ['p0', 'p1', 'p2'];   // rosa (mês) → marrom (encerramentos) → azul (trimestre)
 const TEMPO_MS = 12000;             // 12s por painel, pelo relógio de parede
